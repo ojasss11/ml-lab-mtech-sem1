@@ -4,6 +4,8 @@
 
 **End-to-End Executable Python ML Notebooks — MTech AI-DS (Sem 1)**
 
+[![CI](https://github.com/ojasss11/ml-lab-mtech-sem1/actions/workflows/ci.yml/badge.svg)](https://github.com/ojasss11/ml-lab-mtech-sem1/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Python 3.14](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Scikit-Learn 1.9](https://img.shields.io/badge/scikit--learn-1.9.0-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![NumPy 2.5](https://img.shields.io/badge/NumPy-2.5.1-013243?logo=numpy&logoColor=white)](https://numpy.org/)
@@ -38,8 +40,13 @@ A clean, self-contained collection of 10 Machine Learning practicals featuring m
 
 ```text
 ml-lab-mtech-sem1/
+├── .github/workflows/ci.yml
+├── .gitattributes
+├── .gitignore
+├── LICENSE
 ├── README.md
 ├── requirements.txt
+├── tests/test_notebooks.py
 ├── Practical-01-Python-ML-Packages/
 │   ├── executable/Practical_1_Executable.ipynb
 │   └── original/Practical_1_Mtech.ipynb
@@ -89,6 +96,7 @@ cd ml-lab-mtech-sem1
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1        # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
+python -m pytest -v                  # Structural validation; set EXECUTE_NOTEBOOKS=1 to re-run all 10 notebooks
 ```
 
 Open any `Practical-XX-<Topic>/executable/Practical_X_Executable.ipynb` in VS Code or Jupyter (`jupyter lab` / `jupyter notebook`). When executing programmatically via `nbclient` on Windows, set `asyncio.WindowsSelectorEventLoopPolicy()`.
