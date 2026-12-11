@@ -1,81 +1,207 @@
-# Machine Learning Laboratory (`03023401PC06`) — Practicals 1–10
+<div align="center">
 
-Structured, self-contained collection of all **10 Machine Learning Laboratory practicals** for **MTech AI-DS (1st Year, 1st Semester)** aligned with [ML CERTIFICATE_INDEX (1).pdf](./ML%20CERTIFICATE_INDEX%20%281%29.pdf).
+# Machine Learning Laboratory (`03023401PC06`)
 
-Every practical preserves its original submission untouched inside `original/` while providing a clean, offline-safe, end-to-end executed notebook inside `executable/` with theory, mathematical formulas, outputs, embedded plots, and observations.
+**End-to-End Executable Python ML Notebooks — MTech AI-DS (Sem 1)**
+
+[![Python 3.14](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Scikit-Learn 1.9](https://img.shields.io/badge/scikit--learn-1.9.0-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![NumPy 2.5](https://img.shields.io/badge/NumPy-2.5.1-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![Pandas 3.0](https://img.shields.io/badge/Pandas-3.0.5-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Matplotlib 3.11](https://img.shields.io/badge/Matplotlib-3.11.1-11557C)](https://matplotlib.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-nbclient-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![Practicals Verified](https://img.shields.io/badge/Practicals-10%2F10%20Verified-2EA44F)](#practicals-index)
+
+A clean, self-contained collection of 10 Machine Learning practicals featuring mathematical theory, reproducible implementations, embedded plots, and zero-error end-to-end execution alongside untouched original submissions.
+
+</div>
+
+---
+
+## Key Highlights & Tech Stack
+
+- **100% Offline-Safe Execution:** Built-in Scikit-learn datasets (`load_iris`, `load_diabetes`) and curated inline corpora run cleanly with zero external downloads or API keys.
+- **Reproducible & Leak-Free:** Stratified splits (`random_state=42`), `StandardScaler` / vectorizer `Pipeline` workflows, cross-validation, and from-scratch mathematical verifications.
+- **Complete Lab Documentation:** Every `executable/` notebook contains **Aim**, **Theory & Math Formulas**, **Dataset Descriptions**, **Implementation**, **Output Observations**, and **Conclusion** (`27` saved plots, `0` errors).
+- **Non-Destructive Archive:** Every `original/` directory preserves the initial submitted notebooks and documents byte-for-byte.
+
+| Layer | Libraries (`requirements.txt`) |
+| :--- | :--- |
+| **Numerics & Data** | `numpy==2.5.1`, `pandas==3.0.5`, `scipy==1.18.1` |
+| **Machine Learning** | `scikit-learn==1.9.0` |
+| **Visualization** | `matplotlib==3.11.1`, `seaborn==0.13.2` |
+| **Notebook Runtime** | `nbformat==5.11.1`, `nbclient==0.11.0`, `ipykernel==7.3.0`, `jupyter_client==8.9.1`, `jupyter_core==5.9.1` |
 
 ---
 
 ## Repository Structure
 
 ```text
-PRACTICAL/
-├── ML CERTIFICATE_INDEX (1).pdf          # Official lab manual cover, certificate, and experiment index (1–10)
-├── README.md                             # Repository documentation and verified practical index
-├── requirements.txt                      # Verified Python package versions (Python 3.14.0)
+ml-lab-mtech-sem1/
+├── README.md
+├── requirements.txt
 ├── Practical-1/
-│   ├── original/                         # Untouched original files (Practical_1_Mtech.ipynb)
-│   └── executable/                       # Executed, self-contained notebook (Practical_1_Executable.ipynb)
+│   ├── executable/Practical_1_Executable.ipynb
+│   └── original/Practical_1_Mtech.ipynb
 ├── Practical-2/
-│   ├── original/                         # Practical_2_Mtech.ipynb, ml exp2.ipynb, p2.docx
-│   └── executable/                       # Practical_2_Executable.ipynb
-...
+│   ├── executable/Practical_2_Executable.ipynb
+│   └── original/ (Practical_2_Mtech.ipynb, ml exp2.ipynb, p2.docx)
+├── Practical-3/
+│   ├── executable/Practical_3_Executable.ipynb
+│   └── original/Practical_3_Mtech.ipynb
+├── Practical-4/
+│   ├── executable/Practical_4_Executable.ipynb
+│   └── original/Practical_4_Mtech.ipynb
+├── Practical-5/
+│   ├── executable/Practical_5_Executable.ipynb
+│   └── original/Practical_5_Mtech.ipynb
+├── Practical-6/
+│   ├── executable/Practical_6_Executable.ipynb
+│   └── original/Practical_6_Mtech.ipynb
+├── Practical-7/
+│   ├── executable/Practical_7_Executable.ipynb
+│   └── original/Practical_7_Mtech.ipynb
+├── Practical-8/
+│   ├── executable/Practical_8_Executable.ipynb
+│   └── original/Practical_8_Mtech.ipynb
+├── Practical-9/
+│   ├── executable/Practical_9_Executable.ipynb
+│   └── original/Practical_9_Mtech.ipynb
 └── Practical-10/
-    ├── original/                         # Practical_10_Mtech.ipynb
-    └── executable/                       # Practical_10_Executable.ipynb
+    ├── executable/Practical_10_Executable.ipynb
+    └── original/Practical_10_Mtech.ipynb
 ```
-
-- **`Practical-X/original/`**: Preserves the original notebooks and supporting documents (`p2.docx`) byte-for-byte without modification.
-- **`Practical-X/executable/`**: Contains `Practical_X_Executable.ipynb`, standardized with **Aim**, **Theory & Mathematical Formulas**, **Dataset Descriptions**, **Implementation**, **Output Observations**, and **Conclusion**, executed end-to-end with **0 errors** and **0 internet dependencies**.
 
 ---
 
-## Environment Setup
+## Quickstart
 
-Verified on **Python 3.14.0** (Windows 64-bit) with package versions pinned in [requirements.txt](./requirements.txt):
+### Run in the Cloud (One Click)
+
+Click any **Open in Colab** badge in the [Practicals Index](#practicals-index) below to launch and execute the notebook directly in Google Colab with zero local setup.
+
+### Run Locally
 
 ```powershell
-# 1. Create and activate a virtual environment (optional, recommended)
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+git clone https://github.com/ojasss11/ml-lab-mtech-sem1.git
+cd ml-lab-mtech-sem1
 
-# 2. Install verified dependencies
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1        # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### Opening or Re-Executing Notebooks
-
-- **Interactive:** Open any `Practical-X/executable/Practical_X_Executable.ipynb` in VS Code or Jupyter (`jupyter notebook` / `jupyter lab`).
-- **Headless (Windows):** If executing programmatically with `nbclient`, configure `asyncio.WindowsSelectorEventLoopPolicy()` so ZeroMQ kernel channels do not block on Windows.
+Open any `Practical-X/executable/Practical_X_Executable.ipynb` in VS Code or Jupyter (`jupyter lab` / `jupyter notebook`). When executing programmatically via `nbclient` on Windows, set `asyncio.WindowsSelectorEventLoopPolicy()`.
 
 ---
 
-## Practicals Index & Verified Results
+## Practicals Index
 
-| # | Official Experiment Title (`ML CERTIFICATE_INDEX`) | Executable Notebook | Open in Colab | Dataset(s) | Core Algorithm(s) / Techniques | Key Verified Results |
-| :-: | :--- | :--- | :-: | :--- | :--- | :--- |
-| 1 | Basic exercises on Python ML packages (NumPy, Pandas, Matplotlib, Scikit-learn). | [Practical_1_Executable.ipynb](./Practical-1/executable/Practical_1_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-1/executable/Practical_1_Executable.ipynb) | Inline array & DataFrame; Built-in Iris (`150×4`) | NumPy stats, Pandas `.describe()`, Matplotlib plot, KNN (`k=3`), K-Means (`k=3`), 2D PCA | NumPy `Mean=3.0`, `Std=1.4142`; KNN Test Acc `1.00`; K-Means counts `{0: 39, 1: 50, 2: 61}`; PCA variance `[0.9246, 0.0531]`; **2 plots**, **0 errors** |
-| 2 | Compute Covariance, Correlation Matrix for a given dataset. | [Practical_2_Executable.ipynb](./Practical-2/executable/Practical_2_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-2/executable/Practical_2_Executable.ipynb) | Inline `X/Y` vectors; Student Performance (`5×3`); Built-in Iris (`150×4`) | Sample mean/std, NumPy `cov`/`corrcoef`, Pandas `.cov()`/`.corr()`, scatter plots & Seaborn heatmaps | Pairwise `Cov=0.3625`, `Corr=0.977590`; Student `Corr(Study_Hours, Marks)=0.998011`; Iris `Corr(petal L, petal W)=0.962865`; **4 plots**, **0 errors** |
-| 3 | Implement Linear Regression and compute residual error. | [Practical_3/executable/Practical_3_Executable.ipynb](./Practical-3/executable/Practical_3_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-3/executable/Practical_3_Executable.ipynb) | Inline 5-point sample; Built-in Diabetes (`442×10`) | OLS `LinearRegression`, residual error $e_i = y_i - \hat{y}_i$, RSS, MSE, RMSE, MAE, $R^2$ | Inline `slope=0.60`, `intercept=2.20`, `R²=0.6000`; Diabetes BMI `RMSE=63.73`, `R²=0.2334` vs. 10-feature `RMSE=53.85`, `R²=0.4526`; **3 plots**, **0 errors** |
-| 4 | Implement different distance measures (Euclidean, Manhattan, Cosine) on sample datasets. | [Practical-4/executable/Practical_4_Executable.ipynb](./Practical-4/executable/Practical_4_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-4/executable/Practical_4_Executable.ipynb) | Inline 3D vectors `a, b`; 2D scaled/rotated docs; 6 Iris representatives | From-scratch NumPy & `scipy.spatial.distance` ($L_2$, $L_1$, Cosine), `pdist`/`squareform` heatmaps | `a, b`: Euclidean `5.196152`, Manhattan `9.0`, Cosine `0.025368`; 3× scaled vector Cosine `0.0000`; Iris intra-class clustering verified; **2 plots**, **0 errors** |
-| 5 | Implement Decision Tree (ID3) on a dataset and analyze performance. | [Practical-5/executable/Practical_5_Executable.ipynb](./Practical-5/executable/Practical_5_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-5/executable/Practical_5_Executable.ipynb) | Built-in Iris (`150×4`, stratified 70/30 split) | Entropy & Information Gain verification, `DecisionTreeClassifier(criterion='entropy')`, `max_depth` pruning | Root IG `0.9183` bits (`petal length/width`); Full tree (`depth=6`, `8` leaves): Train `1.0000` / Test `0.8889`; Best pruned `max_depth=3`: Test `0.9333`; **3 plots**, **0 errors** |
-| 6 | Implement k-Nearest Neighbors (kNN) and evaluate accuracy. | [Practical-6/executable/Practical_6_Executable.ipynb](./Practical-6/executable/Practical_6_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-6/executable/Practical_6_Executable.ipynb) | Built-in Iris (`150×4`, stratified 70/30 split) | `KNeighborsClassifier`, `StandardScaler` Pipeline, `k = 1..25` sweep & 5-fold CV, 2D boundary | Raw `k=3` Test `0.9556` vs. Scaled `k=3` Test `0.9111`; Peak Raw Test `0.9778` (`k=5`); Peak Scaled 5-Fold CV `0.9714` (`k=8`) & Scaled Test `0.9556` (`k=9`); **3 plots**, **0 errors** |
-| 7 | Perform Feature Reduction using PCA and visualize transformed features. | [Practical-7/executable/Practical_7_Executable.ipynb](./Practical-7/executable/Practical_7_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-7/executable/Practical_7_Executable.ipynb) | Built-in Iris (`150×4 -> 150×2`) | Unstandardized vs. `StandardScaler` PCA, scree/cumulative variance, loadings, biplot, reconstruction MSE | Unstandardized `PC1+PC2` retains `97.77%` (`MSE=0.025341`); Standardized retains `95.81%` (`MSE=0.041868`); off-diag cov $\le 2.15\times 10^{-14}$; **3 plots**, **0 errors** |
-| 8 | Implement Naive Bayes classifier for text classification. | [Practical-8/executable/Practical_8_Executable.ipynb](./Practical-8/executable/Practical_8_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-8/executable/Practical_8_Executable.ipynb) | Original 4-doc baseline; Curated 40-doc offline sentiment corpus (`28/12` split) | `CountVectorizer` & `TfidfVectorizer` + `MultinomialNB`, $\alpha$-smoothing, log-odds token extraction | Baseline `["I love Python", "I hate errors"]` → `[1, 0]` (`0.7785` / `0.6809`); 40-doc Test Acc `1.0000` (both pipelines); Top tokens `fast (+2.0953)` / `slow (-2.0636)`; **2 plots**, **0 errors** |
-| 9 | Implement Support Vector Machine and tune hyperparameters. | [Practical-9/executable/Practical_9_Executable.ipynb](./Practical-9/executable/Practical_9_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-9/executable/Practical_9_Executable.ipynb) | Built-in Iris (`150×4`, stratified 70/30 split) | Raw vs. `StandardScaler` `SVC`, 5-fold `GridSearchCV` (`linear`, `rbf`, `poly`), 2D support vector plots | Baseline RBF Test `0.9556` raw (`45` SVs) / `0.9333` scaled (`40` SVs); Best CV `0.9905` (`linear, C=100.0`), Test `0.9333` with `9` SVs; **3 plots**, **0 errors** |
-| 10 | Implement Perceptron learning algorithm and evaluate performance. | [Practical-10/executable/Practical_10_Executable.ipynb](./Practical-10/executable/Practical_10_Executable.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-10/executable/Practical_10_Executable.ipynb) | Built-in Iris (`150×4`, stratified 70/30 split) | Raw & scaled `Perceptron`, 3-class OvR, from-scratch NumPy `ScratchPerceptron` convergence study | *Setosa vs. Rest*: `1.0000` Test Acc (`7`–`8` epochs; scratch `0` errors at epoch 3); 3-Class OvR Test `0.8000`; *Versicolor vs. Rest* oscillates (`29`–`41` errors); **2 plots**, **0 errors** |
+| # | Practical & Topic | Dataset | Notebook | Colab |
+| :-: | :--- | :--- | :-: | :-: |
+| 1 | Python ML Packages (NumPy, Pandas, Matplotlib, Sklearn) | Inline & Iris | [View](./Practical-1/executable/Practical_1_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-1/executable/Practical_1_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 2 | Covariance & Correlation Matrix Analysis | Student & Iris | [View](./Practical-2/executable/Practical_2_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-2/executable/Practical_2_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 3 | Linear Regression & Residual Error Analysis | Inline & Diabetes | [View](./Practical-3/executable/Practical_3_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-3/executable/Practical_3_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 4 | Distance Measures (Euclidean, Manhattan, Cosine) | Vectors & Iris | [View](./Practical-4/executable/Practical_4_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-4/executable/Practical_4_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 5 | Decision Tree (ID3 / Entropy) & Pruning | Iris (70/30) | [View](./Practical-5/executable/Practical_5_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-5/executable/Practical_5_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 6 | k-Nearest Neighbors (kNN) & Accuracy Sweep | Iris (70/30) | [View](./Practical-6/executable/Practical_6_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-6/executable/Practical_6_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 7 | Feature Reduction & Visualization with PCA | Iris (`150×4→2`) | [View](./Practical-7/executable/Practical_7_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-7/executable/Practical_7_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 8 | Naive Bayes Text Classification (BoW & TF-IDF) | 40-Doc Corpus | [View](./Practical-8/executable/Practical_8_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-8/executable/Practical_8_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 9 | Support Vector Machine & GridSearchCV Tuning | Iris (70/30) | [View](./Practical-9/executable/Practical_9_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-9/executable/Practical_9_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
+| 10 | Perceptron Learning & Convergence Analysis | Iris (70/30) | [View](./Practical-10/executable/Practical_10_Executable.ipynb) | <a href="https://colab.research.google.com/github/ojasss11/ml-lab-mtech-sem1/blob/main/Practical-10/executable/Practical_10_Executable.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="117" height="20"></a> |
 
 ---
 
-## Original Reference Files Preserved
+## Verified Execution Summaries & Original Archives
 
-- **Practical 1:** [Practical_1_Mtech.ipynb](./Practical-1/original/Practical_1_Mtech.ipynb)
-- **Practical 2:** [Practical_2_Mtech.ipynb](./Practical-2/original/Practical_2_Mtech.ipynb), [ml exp2.ipynb](./Practical-2/original/ml%20exp2.ipynb), [p2.docx](./Practical-2/original/p2.docx)
-- **Practical 3:** [Practical_3_Mtech.ipynb](./Practical-3/original/Practical_3_Mtech.ipynb)
-- **Practical 4:** [Practical_4_Mtech.ipynb](./Practical-4/original/Practical_4_Mtech.ipynb)
-- **Practical 5:** [Practical_5_Mtech.ipynb](./Practical-5/original/Practical_5_Mtech.ipynb)
-- **Practical 6:** [Practical_6_Mtech.ipynb](./Practical-6/original/Practical_6_Mtech.ipynb)
-- **Practical 7:** [Practical_7_Mtech.ipynb](./Practical-7/original/Practical_7_Mtech.ipynb)
-- **Practical 8:** [Practical_8_Mtech.ipynb](./Practical-8/original/Practical_8_Mtech.ipynb)
-- **Practical 9:** [Practical_9_Mtech.ipynb](./Practical-9/original/Practical_9_Mtech.ipynb)
-- **Practical 10:** [Practical_10_Mtech.ipynb](./Practical-10/original/Practical_10_Mtech.ipynb)
+Expand any practical below to inspect its exact verified metrics, algorithmic techniques, and preserved `original/` reference files.
+
+<details>
+<summary><strong>Practical 1 — Basic Exercises on Python ML Packages</strong> · <code>20 cells</code> · <code>2 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** NumPy array statistics, Pandas DataFrame `.describe()`, Matplotlib line plotting, `KNeighborsClassifier(n_neighbors=3)`, `KMeans(n_clusters=3)`, and 2D `PCA`.
+- **Verified Outputs:** NumPy `Mean = 3.0`, `Std = 1.4142`; KNN test accuracy `1.00` (45/45); K-Means cluster counts `{0: 39, 1: 50, 2: 61}`; PCA explained variance ratios `[0.9246, 0.0531]`.
+- **Files:** [Executable](./Practical-1/executable/Practical_1_Executable.ipynb) · Original: [Practical_1_Mtech.ipynb](./Practical-1/original/Practical_1_Mtech.ipynb)
+
+</details>
+
+<details>
+<summary><strong>Practical 2 — Covariance & Correlation Matrix</strong> · <code>17 cells</code> · <code>4 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** Sample mean and standard deviation, NumPy `cov`/`corrcoef`, Pandas `.cov()`/`.corr()`, scatter plots (`Study_Hours`/`Attendance` vs. `Marks`), and annotated Seaborn heatmaps on `load_iris()`.
+- **Verified Outputs:** Pairwise `Cov = 0.3625`, `Corr = 0.977590`; Student `Corr(Study_Hours, Marks) = 0.998011`; Iris `Corr(petal length, petal width) = 0.962865`.
+- **Files:** [Executable](./Practical-2/executable/Practical_2_Executable.ipynb) · Originals: [Practical_2_Mtech.ipynb](./Practical-2/original/Practical_2_Mtech.ipynb), [ml exp2.ipynb](./Practical-2/original/ml%20exp2.ipynb), [p2.docx](./Practical-2/original/p2.docx)
+
+</details>
+
+<details>
+<summary><strong>Practical 3 — Linear Regression & Residual Error</strong> · <code>19 cells</code> · <code>3 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** OLS `LinearRegression` on an inline 5-point sample, single-feature (`bmi`) `load_diabetes()`, and 10-feature `load_diabetes()`, computing residual error $e_i = y_i - \hat{y}_i$, RSS, MSE, RMSE, MAE, and $R^2$ with residual diagnostic plots.
+- **Verified Outputs:** Inline `slope = 0.6000`, `intercept = 2.2000`, `RSS = 2.4000`, `R² = 0.6000`; Diabetes BMI test `RMSE = 63.7325`, `R² = 0.2334`; 10-feature test `RMSE = 53.8534`, `R² = 0.4526`.
+- **Files:** [Executable](./Practical-3/executable/Practical_3_Executable.ipynb) · Original: [Practical_3_Mtech.ipynb](./Practical-3/original/Practical_3_Mtech.ipynb)
+
+</details>
+
+<details>
+<summary><strong>Practical 4 — Distance Measures (Euclidean, Manhattan, Cosine)</strong> · <code>17 cells</code> · <code>2 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** From-scratch NumPy vs. `scipy.spatial.distance` verification ($L_2$, $L_1$, Cosine), magnitude-vs.-angle experiment on scaled/rotated 2D vectors, and 6×6 `load_iris()` pairwise distance matrices with annotated heatmaps.
+- **Verified Outputs:** `a = [1,2,3], b = [4,5,6]` → Euclidean `5.196152`, Manhattan `9.0`, Cosine `0.025368` (`Exact Match = True`); 3× scaled vector Cosine `0.0000`; Iris intra-class clustering verified across all three metrics.
+- **Files:** [Executable](./Practical-4/executable/Practical_4_Executable.ipynb) · Original: [Practical_4_Mtech.ipynb](./Practical-4/original/Practical_4_Mtech.ipynb)
+
+</details>
+
+<details>
+<summary><strong>Practical 5 — Decision Tree (ID3 / Entropy)</strong> · <code>17 cells</code> · <code>3 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** Root Shannon Entropy & Information Gain verification, `DecisionTreeClassifier(criterion='entropy')` on stratified 70/30 `load_iris()`, `max_depth` sensitivity pruning study, confusion matrices, and `plot_tree`.
+- **Verified Outputs:** Root IG `0.9183` bits (`petal length` / `petal width`); unconstrained tree (`depth=6`, `8` leaves): Train `1.0000` / Test `0.8889`; optimal pre-pruned `max_depth=3` (`5` leaves): Train `0.9810` / Test `0.9333`.
+- **Files:** [Executable](./Practical-5/executable/Practical_5_Executable.ipynb) · Original: [Practical_5_Mtech.ipynb](./Practical-5/original/Practical_5_Mtech.ipynb)
+
+</details>
+
+<details>
+<summary><strong>Practical 6 — k-Nearest Neighbors (kNN)</strong> · <code>17 cells</code> · <code>3 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** Baseline raw `KNeighborsClassifier(n_neighbors=3)`, leak-free `StandardScaler` Pipeline comparison, `k = 1..25` sweep with 5-fold stratified CV, confusion matrices, and 2D petal decision boundaries.
+- **Verified Outputs:** Raw `k=3` Test `0.9556` vs. Scaled `k=3` Test `0.9111`; Peak Raw Test `0.9778` (`k=5`); Peak Scaled 5-Fold CV `0.9714` (`k=8`) and Scaled Test `0.9556` (`k=9, 11, 12, 14`).
+- **Files:** [Executable](./Practical-6/executable/Practical_6_Executable.ipynb) · Original: [Practical_6_Mtech.ipynb](./Practical-6/original/Practical_6_Mtech.ipynb)
+
+</details>
+
+<details>
+<summary><strong>Practical 7 — Feature Reduction using PCA</strong> · <code>15 cells</code> · <code>3 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** Unstandardized vs. `StandardScaler` `PCA(n_components=2)` on `load_iris()`, 4-component scree & cumulative variance curves, feature loadings heatmap, 2D biplot, orthogonality check, and reconstruction MSE.
+- **Verified Outputs:** Unstandardized `PC1+PC2` retains `97.77%` (`MSE = 0.025341`); Standardized retains `95.81%` (`MSE = 0.041868`); max off-diagonal covariance $\le 2.15 \times 10^{-14}$.
+- **Files:** [Executable](./Practical-7/executable/Practical_7_Executable.ipynb) · Original: [Practical_7_Mtech.ipynb](./Practical-7/original/Practical_7_Mtech.ipynb)
+
+</details>
+
+<details>
+<summary><strong>Practical 8 — Naive Bayes Text Classification</strong> · <code>15 cells</code> · <code>2 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** Original 4-sentence baseline with `alpha` smoothing check, plus a curated 40-document offline corpus (`28/12` split) comparing `CountVectorizer` and `TfidfVectorizer` + `MultinomialNB`, 5-fold CV, and log-odds token extraction.
+- **Verified Outputs:** Baseline `["I love Python", "I hate errors"]` → `[1, 0]` (`P(Pos) = 0.7785`, `P(Neg) = 0.6809`); 40-doc Test `1.0000` (both pipelines); top tokens `fast (+2.0953)` / `slow (-2.0636)`.
+- **Files:** [Executable](./Practical-8/executable/Practical_8_Executable.ipynb) · Original: [Practical_8_Mtech.ipynb](./Practical-8/original/Practical_8_Mtech.ipynb)
+
+</details>
+
+<details>
+<summary><strong>Practical 9 — Support Vector Machine & Hyperparameter Tuning</strong> · <code>15 cells</code> · <code>3 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** Fixed original syntax errors; evaluated raw vs. `StandardScaler` `SVC(kernel='rbf')`, ran 5-fold stratified `GridSearchCV` (`linear`, `rbf`, `poly`), plotted `C × gamma` CV heatmap and 2D support vector decision boundaries.
+- **Verified Outputs:** Baseline RBF Test `0.9556` raw (`45` SVs) / `0.9333` scaled (`40` SVs); Best 5-Fold CV `0.9905` (`svm__kernel='linear'`, `svm__C=100.0`), Test `0.9333` with `9` SVs.
+- **Files:** [Executable](./Practical-9/executable/Practical_9_Executable.ipynb) · Original: [Practical_9_Mtech.ipynb](./Practical-9/original/Practical_9_Mtech.ipynb)
+
+</details>
+
+<details>
+<summary><strong>Practical 10 — Perceptron Learning Algorithm</strong> · <code>13 cells</code> · <code>2 plots</code> · <code>0 errors</code></summary>
+
+- **Algorithms & Exercises:** Raw & scaled binary `Perceptron` (*Setosa vs. Rest*), 3-class One-vs-Rest `Perceptron`, from-scratch `ScratchPerceptron` epoch convergence study (*Setosa* vs. *Versicolor*), and 2D hyperplane plot.
+- **Verified Outputs:** *Setosa vs. Rest*: `1.0000` Test Acc (`7`–`8` epochs; scratch `0` errors at epoch 3); 3-Class OvR Test `0.8000`; *Versicolor vs. Rest* oscillates (`29`–`41` training errors).
+- **Files:** [Executable](./Practical-10/executable/Practical_10_Executable.ipynb) · Original: [Practical_10_Mtech.ipynb](./Practical-10/original/Practical_10_Mtech.ipynb)
+
+</details>
