@@ -48,33 +48,43 @@ ml-lab-mtech-sem1/
 ├── requirements.txt
 ├── tests/test_notebooks.py
 ├── Practical-01-Python-ML-Packages/
+│   ├── README.md
 │   ├── executable/Practical_1_Executable.ipynb
 │   └── original/Practical_1_Mtech.ipynb
 ├── Practical-02-Covariance-and-Correlation/
+│   ├── README.md
 │   ├── executable/Practical_2_Executable.ipynb
 │   └── original/ (Practical_2_Mtech.ipynb, ml exp2.ipynb, p2.docx)
 ├── Practical-03-Linear-Regression-Residuals/
+│   ├── README.md
 │   ├── executable/Practical_3_Executable.ipynb
 │   └── original/Practical_3_Mtech.ipynb
 ├── Practical-04-Distance-Measures/
+│   ├── README.md
 │   ├── executable/Practical_4_Executable.ipynb
 │   └── original/Practical_4_Mtech.ipynb
 ├── Practical-05-Decision-Tree-ID3/
+│   ├── README.md
 │   ├── executable/Practical_5_Executable.ipynb
 │   └── original/Practical_5_Mtech.ipynb
 ├── Practical-06-KNN-Classification/
+│   ├── README.md
 │   ├── executable/Practical_6_Executable.ipynb
 │   └── original/Practical_6_Mtech.ipynb
 ├── Practical-07-PCA-Feature-Reduction/
+│   ├── README.md
 │   ├── executable/Practical_7_Executable.ipynb
 │   └── original/Practical_7_Mtech.ipynb
 ├── Practical-08-Naive-Bayes-Text-Classification/
+│   ├── README.md
 │   ├── executable/Practical_8_Executable.ipynb
 │   └── original/Practical_8_Mtech.ipynb
 ├── Practical-09-SVM-Hyperparameter-Tuning/
+│   ├── README.md
 │   ├── executable/Practical_9_Executable.ipynb
 │   └── original/Practical_9_Mtech.ipynb
 └── Practical-10-Perceptron-Learning/
+    ├── README.md
     ├── executable/Practical_10_Executable.ipynb
     └── original/Practical_10_Mtech.ipynb
 ```
